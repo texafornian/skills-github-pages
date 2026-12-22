@@ -1,3 +1,5 @@
 ---
-title: Welcome to my blog!
+title: Welcome to the texafornian blog...
 ---
+
+* Some Title Here
